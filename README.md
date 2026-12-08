@@ -1,53 +1,53 @@
-# [Project Title]
+# Palmer Penguins Analysis
 
-[One paragraph: what this project analyzes, for whom, and why it
-matters. Write it for a reader who has never seen your data.]
+This project looks at the Palmer Penguins dataset. I want to compare penguin body measurements and see how they are different between species. I am using Python and pandas to clean and look through the data.
 
 ## Analysis Question
 
-[Your question, in one sentence.]
+How do body mass and flipper length compare between the different penguin species?
 
 ## Data Sources
 
-* **[Dataset name]**: [who published it], accessed [date].
-  [Link or file location]. License: [license or terms].
+* Palmer Penguins dataset, accessed December 7, 2026.
+* The original file is saved in `data/raw/penguins.csv`.
+* License: CC0.
 
-See `data/README.md` for the full data description and its limits.
+See `data/README.md` for more information about the data and its limits.
 
 ## How to Run This Project
 
-1. Clone or download this repository.
-2. Install the packages: `pip install -r requirements.txt`
-3. Open `notebooks/analysis.ipynb` in JupyterLab.
-4. Choose **Kernel > Restart Kernel and Run All Cells**.
+1. Download or clone this repository.
+2. Open `notebooks/analysis.ipynb` in JupyterLab.
+3. Restart the kernel and run all the cells.
 
-## Key Findings
+## Initial Findings
 
-* [Finding 1, with a number in it.]
-* [Finding 2, with a number in it.]
-* [Finding 3, with a number in it.]
+* The dataset has 344 rows.
+* The sex column has 11 missing values.
+* The measurement columns each have 2 missing values.
 
 ## Limitations and Future Work
 
-* [The most important limit of this data or analysis.]
-* [What you would do next with more time or more data.]
+* Some of the data is missing, so I need to clean it before the final analysis.
+* The dataset only includes certain penguin species and islands.
+* Next I will clean the data and compare the measurements between species.
 
 ## Project Structure
 
-```
-portfolio-project/
+```text
+penguins-analysis/
 ├── data/
-│   ├── raw/              # Original data, never edited
-│   └── README.md         # Data sources and limits
+│   ├── raw/
+│   │   └── penguins.csv
+│   └── README.md
 ├── notebooks/
-│   └── analysis.ipynb    # The full analysis
+│   └── analysis.ipynb
 ├── output/
-│   └── figures/          # Saved charts
-├── requirements.txt
+│   └── figures/
+├── .gitignore
 └── README.md
 ```
 
 ## Author
 
-[Your name], [month and year]. Built for CIS215 Foundations of Data
-Analytics at Phoenix College.
+Wendy Guzman, December 2026. Built for CIS215 Foundations of Data Analytics at Phoenix College.
