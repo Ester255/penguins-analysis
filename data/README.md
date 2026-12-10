@@ -2,8 +2,7 @@
 
 ## penguins.csv
 
-* **Source:** Palmer Penguins dataset
-* **Date accessed:** December 7, 2026
+* **Source:** Palmer Penguins dataset published by Allison Horst, Alison Hill, and Kristen Gorman. Downloaded from: https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv* **Date accessed:** December 7, 2026
 * **Description:** This dataset has 344 penguins with measurements and information about each penguin.
 * **License or terms:** CC0
 
