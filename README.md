@@ -28,9 +28,9 @@ See `data/README.md` for more information about the data and its limits.
 
 ## Limitations and Future Work
 
-* Some of the data is missing, so I need to clean it before the final analysis.
-* The dataset only includes certain penguin species and islands.
-* Next I will clean the data and compare the measurements between species.
+* I removed 11 rows that had missing values before doing the analysis.
+* The dataset only includes certain penguin species and islands, so it does not represent every penguin.
+* I compared body mass and flipper length between the three species and found that Gentoo penguins were heavier and had longer flippers on average.
 
 ## Project Structure
 
@@ -51,3 +51,7 @@ penguins-analysis/
 ## Author
 
 Wendy Guzman, December 2026. Built for CIS215 Foundations of Data Analytics at Phoenix College.
+
+## AI Tool
+
+AI tool used: ChatGPT, GPT-5.6 luna. I used it for guidance when I got confused with Git and file paths.
