@@ -16,21 +16,27 @@ See `data/README.md` for more information about the data and its limits.
 
 ## How to Run This Project
 
+This project was created using Python 3.14.7.
+
 1. Download or clone this repository.
-2. Open `notebooks/analysis.ipynb` in JupyterLab.
-3. Restart the kernel and run all the cells.
+2. Open a terminal in the main project folder.
+3. Install the required packages using `pip install -r requirements.txt`.
+4. Open `notebooks/analysis.ipynb` in JupyterLab.
+5. Restart the kernel and run all the cells.
 
-## Initial Findings
+## Key Findings
 
-* The dataset has 344 rows.
-* The sex column has 11 missing values.
-* The measurement columns each have 2 missing values.
+* The original dataset contained 344 rows and 333 remained after cleaning.
+* No duplicate rows were found.
+* The sex column had 11 missing values and each body measurement column had 2 missing values.
+* Gentoo penguins had the highest average body mass.
+* Gentoo penguins also had the longest flippers on average.
 
 ## Limitations and Future Work
 
-* I removed 11 rows that had missing values before doing the analysis.
-* The dataset only includes certain penguin species and islands, so it does not represent every penguin.
-* I compared body mass and flipper length between the three species and found that Gentoo penguins were heavier and had longer flippers on average.
+* Removing 11 rows with missing values could affect the results.
+* The dataset only includes certain penguin species and islands, so it does not represent all penguins.
+* In the future I would compare body measurements between male and female penguins within each species and explore how missing values could affect my findings.
 
 ## Project Structure
 
